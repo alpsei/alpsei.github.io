@@ -18,6 +18,11 @@ export const projects: Project[] = [
     tags: ['Tauri v2', 'Python', 'MCP', 'Local LLM', 'RAG'],
     links: [
       {
+        label: { en: 'Live Page', tr: 'Canlı Sayfa' },
+        url: 'https://alpsei.github.io/kasif',
+        kind: 'live',
+      },
+      {
         label: { en: 'GitHub', tr: 'GitHub' },
         url: 'https://github.com/alpsei/kasif',
         kind: 'github',
