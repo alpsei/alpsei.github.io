@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alper Serin — Local AI, Multimodal Retrieval & Systems Tools</title>
+    <meta
+      name="description"
+      content="Alper Serin — AI & Systems Developer building Local AI, Multimodal Retrieval, RAG/MCP servers, and Rust/Tauri desktop tools."
+    />
+    <meta property="og:title" content="Alper Serin — Portfolio & Project Hub" />
+    <meta
+      property="og:description"
+      content="AI & Systems Developer | Local AI, Multimodal Retrieval, RAG/MCP & Desktop Tools"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://alpsei.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-canvas text-ink antialiased selection:bg-accent/20 selection:text-ink">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
